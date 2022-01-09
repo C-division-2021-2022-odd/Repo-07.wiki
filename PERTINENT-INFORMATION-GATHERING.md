@@ -1,5 +1,0 @@
-# PERTINENT INFORMATION GATHERING
-
-## NEED STATEMENT
-
-Automatic stacking machine
